@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#131B26" />
+    </linearGradient>
+    <linearGradient id="panel-dark" x1="760" y1="34" x2="1148" y2="266" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161F2C" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0F1621" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient id="accent-line-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.85" />
+    </linearGradient>
+    <radialGradient id="glow-sky-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 110) rotate(90) scale(160 240)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-indigo-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 220) rotate(90) scale(140 200)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#30363D" fill-opacity="0.45" />
+    </pattern>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="299" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <!-- Base surface & subtle technical dot grid -->
+    <rect x="0" y="0" width="1200" height="300" fill="url(#bg-dark)" />
+    <rect x="0" y="0" width="1200" height="300" fill="url(#grid-dark)" />
+    <rect x="640" y="0" width="560" height="300" fill="url(#glow-sky-dark)" />
+    <rect x="720" y="0" width="480" height="300" fill="url(#glow-indigo-dark)" />
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" stroke="#30363D" stroke-width="1" />
+
+  <!-- Left column: Identity & positioning -->
+  <!-- Status pill -->
+  <rect x="56" y="38" width="376" height="26" rx="13" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <circle cx="72" cy="51" r="3.5" fill="#3FB950" />
+  <text x="84" y="55" fill="#8B949E" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6">AI AGENT SYSTEMS · PRODUCTION ENGINEERING</text>
+
+  <!-- Main name line -->
+  <text x="56" y="116" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="40" font-weight="700">温家豪<tspan dx="16" fill="#8B949E" font-size="21" font-weight="500" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">/ Jiahao Wen</tspan></text>
+
+  <!-- Role headline -->
+  <text x="56" y="158" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="600">AI Agent 系统工程师 · 多智能体编排 / Hybrid RAG / 安全与评测</text>
+
+  <!-- Tagline -->
+  <text x="56" y="192" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="400">聚焦可观测、可评测、生产级可用的多智能体应用架构与工程落地</text>
+
+  <!-- Bottom 4 minimalist capability pills -->
+  <rect x="56" y="226" width="112" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="112" y="244" text-anchor="middle" fill="#58A6FF" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500">Multi-Agent</text>
+
+  <rect x="180" y="226" width="104" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="232" y="244" text-anchor="middle" fill="#58A6FF" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500">Hybrid RAG</text>
+
+  <rect x="296" y="226" width="112" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="352" y="244" text-anchor="middle" fill="#58A6FF" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500">MCP · AG-UI</text>
+
+  <rect x="420" y="226" width="122" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="481" y="244" text-anchor="middle" fill="#58A6FF" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500">Safety &amp; Eval</text>
+
+  <!-- Right column: Minimalist Agent Runtime Architecture Card -->
+  <rect x="760" y="32" width="388" height="236" rx="12" fill="url(#panel-dark)" stroke="#30363D" stroke-width="1" />
+
+  <!-- Card header -->
+  <text x="780" y="56" fill="#8B949E" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">AGENT RUNTIME ARCHITECTURE</text>
+  <circle cx="1102" cy="52" r="3" fill="#30363D" />
+  <circle cx="1114" cy="52" r="3" fill="#30363D" />
+  <circle cx="1126" cy="52" r="3" fill="#3FB950" />
+  <line x1="776" y1="66" x2="1132" y2="66" stroke="#21262D" stroke-width="1" />
+
+  <!-- Top orchestration box -->
+  <rect x="780" y="78" width="348" height="36" rx="8" fill="#1C2533" stroke="#388BFD" stroke-opacity="0.45" stroke-width="1" />
+  <text x="954" y="100" text-anchor="middle" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="600">意图融合 · 任务编排（LangGraph / AgentScope）</text>
+
+  <!-- Branch connectors (top to middle) -->
+  <line x1="954" y1="114" x2="954" y2="124" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.2" />
+  <path d="M864 134 L864 124 L1044 124 L1044 134" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.2" fill="none" />
+  <circle cx="864" cy="134" r="2.2" fill="#38BDF8" />
+  <circle cx="1044" cy="134" r="2.2" fill="#38BDF8" />
+
+  <!-- Middle left box: Hybrid RAG & Memory -->
+  <rect x="780" y="136" width="166" height="48" rx="8" fill="#161E2B" stroke="#30363D" stroke-width="1" />
+  <text x="863" y="156" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="600">Hybrid RAG · 记忆</text>
+  <text x="863" y="174" text-anchor="middle" fill="#8B949E" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Qdrant · Chroma · BM25</text>
+
+  <!-- Middle right box: Protocol & Safety Guardrails -->
+  <rect x="962" y="136" width="166" height="48" rx="8" fill="#161E2B" stroke="#30363D" stroke-width="1" />
+  <text x="1045" y="156" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="600">协议与安全护栏</text>
+  <text x="1045" y="174" text-anchor="middle" fill="#8B949E" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">MCP · AG-UI · SQLGlot</text>
+
+  <!-- Merge connectors (middle to bottom) -->
+  <path d="M864 184 L864 195 L1044 195 L1044 184" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.2" fill="none" />
+  <line x1="954" y1="195" x2="954" y2="206" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.2" />
+  <circle cx="954" cy="206" r="2.2" fill="#818CF8" />
+
+  <!-- Bottom unified observability & eval bar -->
+  <rect x="780" y="208" width="348" height="42" rx="8" fill="#17212F" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1" />
+  <text x="954" y="226" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="600">全链路可观测与自动评测</text>
+  <text x="954" y="242" text-anchor="middle" fill="#8B949E" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">OTel · Langfuse · Prometheus · LLM-Judge</text>
+</svg>
