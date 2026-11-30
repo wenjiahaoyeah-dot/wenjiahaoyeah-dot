@@ -16,6 +16,6 @@
 ## 常用工具
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,ts,react,docker,redis&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,react,docker,redis&amp;theme=light" alt="Python、FastAPI、TypeScript、React、Docker、Redis" width="260">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Cts%2Creact%2Cdocker%2Credis&amp;theme=dark&amp;perline=6">
+  <img src="https://skillicons.dev/icons?i=python%2Cfastapi%2Cts%2Creact%2Cdocker%2Credis&amp;theme=light&amp;perline=6" alt="Python、FastAPI、TypeScript、React、Docker、Redis" width="260">
 </picture>
